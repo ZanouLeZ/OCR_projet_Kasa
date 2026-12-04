@@ -1,4 +1,4 @@
-import "../components/styles/banner.sass";
+import "./styles/banner.sass";
 
 export default function Banner({ text, opacity = 1, bgUrl = "" }) {
   return (
@@ -12,3 +12,4 @@ export default function Banner({ text, opacity = 1, bgUrl = "" }) {
     </section>
   );
 }
+//commentaire : le composant Banner est un composant React qui affiche une bannière avec un texte, une opacité et une image de fond. Il utilise des styles définis dans le fichier banner.sass.
