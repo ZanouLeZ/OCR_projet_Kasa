@@ -1,4 +1,4 @@
-import "./styles/banner.sass";
+import "./styles/Banner.sass";
 
 export default function Banner({ text, opacity = 1, bgUrl = "" }) {
   return (
